@@ -1,0 +1,13 @@
+id,记录类型,图面标签,归属或前置记录
+B01,部位,Eyes,成蝶
+B02,部位,Antennae,成蝶
+B03,部位,Veins,翅
+B04,部位,Forewing,成蝶
+B05,部位,Inner Angle,翅
+B06,部位,Hind Wing,成蝶
+B07,部位,Thorax,成蝶
+B08,部位,Abdomen,成蝶
+L01,阶段,Eggs,
+L02,阶段,Caterpillar,L01
+L03,阶段,Chrysalis,L02
+L04,阶段,Adult,L03
