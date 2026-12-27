@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="400 1157 330 212" font-family="Noto Sans CJK SC,sans-serif" fill="#302823"><g transform="translate(414 1163) rotate(0) scale(1)">
+<path d="M0 0L302 0" fill="none" stroke="#302823" stroke-width="2"/>
+<text style="font-variant-numeric:tabular-nums" x="0" y="33" font-size="21" font-weight="700" fill="#302823" text-anchor="start">制片地区  /  前五</text>
+<text style="font-variant-numeric:tabular-nums" x="0" y="64.0" font-size="16" font-weight="400" fill="#302823" text-anchor="start">美国</text>
+<text style="font-variant-numeric:tabular-nums" x="302" y="64.0" font-size="17" font-weight="700" fill="#302823" text-anchor="end">141</text>
+<rect x="0" y="71.0" width="210.795" height="5.800000000000001" fill="#726658"/>
+<text style="font-variant-numeric:tabular-nums" x="0" y="90.8" font-size="16" font-weight="400" fill="#302823" text-anchor="start">英国</text>
+<text style="font-variant-numeric:tabular-nums" x="302" y="90.8" font-size="17" font-weight="700" fill="#302823" text-anchor="end">38</text>
+<rect x="0" y="97.8" width="56.81" height="5.800000000000001" fill="#726658"/>
+<text style="font-variant-numeric:tabular-nums" x="0" y="117.6" font-size="16" font-weight="400" fill="#302823" text-anchor="start">日本</text>
+<text style="font-variant-numeric:tabular-nums" x="302" y="117.6" font-size="17" font-weight="700" fill="#302823" text-anchor="end">35</text>
+<rect x="0" y="124.6" width="52.325" height="5.800000000000001" fill="#726658"/>
+<text style="font-variant-numeric:tabular-nums" x="0" y="144.4" font-size="16" font-weight="400" fill="#302823" text-anchor="start">中国香港</text>
+<text style="font-variant-numeric:tabular-nums" x="302" y="144.4" font-size="17" font-weight="700" fill="#302823" text-anchor="end">30</text>
+<rect x="0" y="151.4" width="44.85" height="5.800000000000001" fill="#726658"/>
+<text style="font-variant-numeric:tabular-nums" x="0" y="171.2" font-size="16" font-weight="400" fill="#302823" text-anchor="start">中国大陆</text>
+<text style="font-variant-numeric:tabular-nums" x="302" y="171.2" font-size="17" font-weight="700" fill="#302823" text-anchor="end">26</text>
+<rect x="0" y="178.2" width="38.87" height="5.800000000000001" fill="#726658"/>
+</g></svg>
