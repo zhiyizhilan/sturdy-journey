@@ -1,0 +1,548 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="594mm" height="841mm" viewBox="0 0 1188 1682" font-family="Noto Sans CJK SC,sans-serif" fill="#222">
+<rect x="0" y="0" width="1188" height="1682" fill="white"/>
+<text x="46" y="50" font-size="22" font-weight="700" fill="#222" text-anchor="start">光 影 档 案     /     豆瓣电影 TOP 250</text>
+<text x="1142" y="50" font-size="18" font-weight="500" fill="#444" text-anchor="end">09    /    对角蒙太奇    ·    构图草案</text>
+<path d="M46 71L1142 71" fill="none" stroke="#222" stroke-width="3"/>
+<text x="44" y="146" font-size="56" font-weight="900" fill="#222" text-anchor="start">2010 年代领跑，仅多 3 部</text>
+<text x="1142" y="118" font-size="23" font-weight="700" fill="#222" text-anchor="end">2010 年代   79 部</text>
+<text x="1142" y="151" font-size="23" font-weight="700" fill="#555" text-anchor="end">2000 年代   76 部</text>
+<path d="M46 179L1142 179" fill="none" stroke="#aaa" stroke-width="1"/>
+<path d="M46 1552L1142 1552" fill="none" stroke="#222" stroke-width="2"/>
+<text x="46" y="1586" font-size="16" font-weight="700" fill="#222" text-anchor="start">① 看年代数量      ② 比较分项      ③ 沿胶片选片     /     每格选该年代排名最靠前的一部，# 为全榜排名。</text>
+<text x="46" y="1618" font-size="16" font-weight="500" fill="#222" text-anchor="start">条形按部数从零起，各栏独立刻度。类型、地区、导演可重复计入。散点一片一点。片长按参考版本。</text>
+<text x="46" y="1650" font-size="16" font-weight="500" fill="#222" text-anchor="start">来源   豆瓣电影 Top 250     /     2026.12.18 采集    /    每部按首列年份计一次，不重复计入前 100 名。</text>
+<text x="1142" y="1650" font-size="16" font-weight="400" fill="#333" text-anchor="end">作者 __________</text>
+<g transform="translate(47 212) rotate(0) scale(1.03)">
+<rect x="0" y="0" width="400" height="446" fill="#e5e5e5"/>
+<circle cx="209" cy="194" r="170" fill="#ccc"/>
+<path d="M0 446L16 400 133 339 156 237 261 256 269 348 385 400 400 446Z" fill="#555"/>
+<path d="M144 312L221 358 267 308 308 446H173Z" fill="#aaa"/>
+<path d="M86 166 Q79 28 231 38L304 98 300 178 335 221 309 232 304 279 282 315 228 329 114 265Z" fill="#f9f9f9"/>
+<path d="M92 190L164 146 182 211 246 320 210 340 98 260Z" fill="#999"/>
+<path d="M54 328L25 254 46 210 Q-3 47 148 17 Q277 -12 339 89L297 116 229 74 144 129 121 223 88 193 111 267Z" fill="#222"/>
+<path d="M213 157L252 142 291 160 251 154Z M223 176Q248 154 283 175L248 168Z M246 260L282 249 308 257 282 269Z" fill="#222"/>
+<circle cx="256" cy="172" r="7" fill="#222"/>
+<path d="M285 180L299 225 277 231 307 233Z" fill="#888"/>
+<rect x="0" y="117" width="400" height="7" fill="white"/>
+<rect x="0" y="235" width="400" height="7" fill="white"/>
+<rect x="0" y="338" width="400" height="7" fill="white"/>
+<rect x="181" y="0" width="6" height="120" fill="white"/>
+<rect x="317" y="120" width="7" height="120" fill="white"/>
+<rect x="148" y="237" width="6" height="105" fill="white"/>
+<rect x="286" y="339" width="7" height="110" fill="white"/>
+<rect x="0" y="243" width="140" height="95" fill="#888"/>
+<circle cx="78" cy="276" r="23" fill="#eee"/>
+<path d="M24 338Q75 248 128 338Z" fill="#eee"/>
+<rect x="0" y="0" width="96" height="68" fill="#444"/>
+<text x="10" y="44" font-size="36" font-weight="900" fill="white" text-anchor="start">250</text>
+</g>
+<g transform="translate(487 228) rotate(0) scale(1)">
+<text x="0" y="26" font-size="24" font-weight="700" fill="#222" text-anchor="start">①  上榜电影的年代分布</text>
+<text x="655" y="24" font-size="16" font-weight="400" fill="#555" text-anchor="end">单位 / 部</text>
+<path d="M34 366.0L655 366.0" fill="none" stroke="#222" stroke-width="1"/>
+<text x="25" y="371.0" font-size="14" font-weight="400" fill="#555" text-anchor="end">0</text>
+<path d="M34 295.75L655 295.75" fill="none" stroke="#ddd" stroke-width="1"/>
+<text x="25" y="300.75" font-size="14" font-weight="400" fill="#555" text-anchor="end">20</text>
+<path d="M34 225.5L655 225.5" fill="none" stroke="#ddd" stroke-width="1"/>
+<text x="25" y="230.5" font-size="14" font-weight="400" fill="#555" text-anchor="end">40</text>
+<path d="M34 155.25L655 155.25" fill="none" stroke="#ddd" stroke-width="1"/>
+<text x="25" y="160.25" font-size="14" font-weight="400" fill="#555" text-anchor="end">60</text>
+<path d="M34 85.0L655 85.0" fill="none" stroke="#ddd" stroke-width="1"/>
+<text x="25" y="90.0" font-size="14" font-weight="400" fill="#555" text-anchor="end">80</text>
+<rect x="45.087999999999994" y="355.4625" width="39.424" height="10.537500000000001" fill="#aaa"/>
+<text x="64.8" y="346.4625" font-size="20" font-weight="700" fill="#222" text-anchor="middle">3</text>
+<text x="64.8" y="389" font-size="16" font-weight="500" fill="#222" text-anchor="middle">1930</text>
+<rect x="106.688" y="362.4875" width="39.424" height="3.5125" fill="#aaa"/>
+<text x="126.4" y="353.4875" font-size="20" font-weight="700" fill="#222" text-anchor="middle">1</text>
+<text x="126.4" y="389" font-size="16" font-weight="500" fill="#222" text-anchor="middle">1940</text>
+<rect x="168.288" y="344.925" width="39.424" height="21.075000000000003" fill="#aaa"/>
+<text x="188.0" y="335.925" font-size="20" font-weight="700" fill="#222" text-anchor="middle">6</text>
+<text x="188.0" y="389" font-size="16" font-weight="500" fill="#222" text-anchor="middle">1950</text>
+<rect x="229.888" y="348.4375" width="39.424" height="17.5625" fill="#aaa"/>
+<text x="249.6" y="339.4375" font-size="20" font-weight="700" fill="#222" text-anchor="middle">5</text>
+<text x="249.6" y="389" font-size="16" font-weight="500" fill="#222" text-anchor="middle">1960</text>
+<rect x="291.488" y="351.95" width="39.424" height="14.05" fill="#aaa"/>
+<text x="311.2" y="342.95" font-size="20" font-weight="700" fill="#222" text-anchor="middle">4</text>
+<text x="311.2" y="389" font-size="16" font-weight="500" fill="#222" text-anchor="middle">1970</text>
+<rect x="353.088" y="309.8" width="39.424" height="56.2" fill="#aaa"/>
+<text x="372.8" y="300.8" font-size="20" font-weight="700" fill="#222" text-anchor="middle">16</text>
+<text x="372.8" y="389" font-size="16" font-weight="500" fill="#222" text-anchor="middle">1980</text>
+<rect x="414.68800000000005" y="169.29999999999998" width="39.424" height="196.70000000000002" fill="#222"/>
+<text x="434.40000000000003" y="160.29999999999998" font-size="20" font-weight="700" fill="#222" text-anchor="middle">56</text>
+<text x="434.40000000000003" y="389" font-size="16" font-weight="500" fill="#222" text-anchor="middle">1990</text>
+<rect x="476.288" y="99.05000000000001" width="39.424" height="266.95" fill="#222"/>
+<text x="496.0" y="90.05000000000001" font-size="20" font-weight="700" fill="#222" text-anchor="middle">76</text>
+<text x="496.0" y="389" font-size="16" font-weight="500" fill="#222" text-anchor="middle">2000</text>
+<rect x="537.888" y="88.51249999999999" width="39.424" height="277.4875" fill="#222"/>
+<text x="557.6" y="79.51249999999999" font-size="20" font-weight="700" fill="#222" text-anchor="middle">79</text>
+<text x="557.6" y="389" font-size="16" font-weight="500" fill="#222" text-anchor="middle">2010</text>
+<rect x="599.488" y="351.95" width="39.424" height="14.05" fill="#aaa"/>
+<text x="619.2" y="342.95" font-size="20" font-weight="700" fill="#222" text-anchor="middle">4</text>
+<text x="619.2" y="389" font-size="16" font-weight="500" fill="#222" text-anchor="middle">2020</text>
+<text x="0" y="417" font-size="15" font-weight="400" fill="#555" text-anchor="start">年份为年代起年，2020 年代尚未结束。</text>
+</g>
+<g transform="translate(61 786) rotate(-7) scale(1)">
+<g transform="translate(0 0) rotate(0) scale(1)">
+<rect x="0" y="0" width="1073" height="115" fill="#333"/>
+<rect x="12.0" y="6.0" width="190.6" height="103.0" fill="#eee"/>
+<rect x="3.0" y="11.5" width="5" height="8" fill="white"/>
+<rect x="206.6" y="11.5" width="5" height="8" fill="white"/>
+<rect x="3.0" y="40.25" width="5" height="8" fill="white"/>
+<rect x="206.6" y="40.25" width="5" height="8" fill="white"/>
+<rect x="3.0" y="69.0" width="5" height="8" fill="white"/>
+<rect x="206.6" y="69.0" width="5" height="8" fill="white"/>
+<rect x="3.0" y="97.75" width="5" height="8" fill="white"/>
+<rect x="206.6" y="97.75" width="5" height="8" fill="white"/>
+<text x="107.3" y="33.349999999999994" font-size="15" font-weight="500" fill="#555" text-anchor="middle">1930s    #34</text>
+<text x="107.3" y="65.55" font-size="23" font-weight="700" fill="#222" text-anchor="middle">乱世佳人</text>
+<text x="107.3" y="95.44999999999999" font-size="14.584615384615384" font-weight="400" fill="#222" text-anchor="middle">1939  /  9.3 分  /  238 min</text>
+<rect x="226.6" y="6.0" width="190.6" height="103.0" fill="#eee"/>
+<rect x="217.6" y="11.5" width="5" height="8" fill="white"/>
+<rect x="421.2" y="11.5" width="5" height="8" fill="white"/>
+<rect x="217.6" y="40.25" width="5" height="8" fill="white"/>
+<rect x="421.2" y="40.25" width="5" height="8" fill="white"/>
+<rect x="217.6" y="69.0" width="5" height="8" fill="white"/>
+<rect x="421.2" y="69.0" width="5" height="8" fill="white"/>
+<rect x="217.6" y="97.75" width="5" height="8" fill="white"/>
+<rect x="421.2" y="97.75" width="5" height="8" fill="white"/>
+<text x="321.9" y="33.349999999999994" font-size="15" font-weight="500" fill="#555" text-anchor="middle">1940s    #249</text>
+<text x="321.9" y="65.55" font-size="23" font-weight="700" fill="#222" text-anchor="middle">魂断蓝桥</text>
+<text x="321.9" y="95.44999999999999" font-size="14.584615384615384" font-weight="400" fill="#222" text-anchor="middle">1940  /  8.8 分  /  108 min</text>
+<rect x="441.2" y="6.0" width="190.6" height="103.0" fill="#eee"/>
+<rect x="432.2" y="11.5" width="5" height="8" fill="white"/>
+<rect x="635.8" y="11.5" width="5" height="8" fill="white"/>
+<rect x="432.2" y="40.25" width="5" height="8" fill="white"/>
+<rect x="635.8" y="40.25" width="5" height="8" fill="white"/>
+<rect x="432.2" y="69.0" width="5" height="8" fill="white"/>
+<rect x="635.8" y="69.0" width="5" height="8" fill="white"/>
+<rect x="432.2" y="97.75" width="5" height="8" fill="white"/>
+<rect x="635.8" y="97.75" width="5" height="8" fill="white"/>
+<text x="536.5" y="33.349999999999994" font-size="15" font-weight="500" fill="#555" text-anchor="middle">1950s    #18</text>
+<text x="536.5" y="65.55" font-size="23" font-weight="700" fill="#222" text-anchor="middle">控方证人</text>
+<text x="536.5" y="95.44999999999999" font-size="14.584615384615384" font-weight="400" fill="#222" text-anchor="middle">1957  /  9.6 分  /  116 min</text>
+<rect x="655.8" y="6.0" width="190.6" height="103.0" fill="#eee"/>
+<rect x="646.8" y="11.5" width="5" height="8" fill="white"/>
+<rect x="850.4" y="11.5" width="5" height="8" fill="white"/>
+<rect x="646.8" y="40.25" width="5" height="8" fill="white"/>
+<rect x="850.4" y="40.25" width="5" height="8" fill="white"/>
+<rect x="646.8" y="69.0" width="5" height="8" fill="white"/>
+<rect x="850.4" y="69.0" width="5" height="8" fill="white"/>
+<rect x="646.8" y="97.75" width="5" height="8" fill="white"/>
+<rect x="850.4" y="97.75" width="5" height="8" fill="white"/>
+<text x="751.0999999999999" y="33.349999999999994" font-size="15" font-weight="500" fill="#555" text-anchor="middle">1960s    #53</text>
+<text x="751.0999999999999" y="65.55" font-size="23" font-weight="700" fill="#222" text-anchor="middle">大闹天宫</text>
+<text x="751.0999999999999" y="95.44999999999999" font-size="14.584615384615384" font-weight="400" fill="#222" text-anchor="middle">1961  /  9.4 分  /  114 min</text>
+<rect x="870.4" y="6.0" width="190.6" height="103.0" fill="#eee"/>
+<rect x="861.4" y="11.5" width="5" height="8" fill="white"/>
+<rect x="1065.0" y="11.5" width="5" height="8" fill="white"/>
+<rect x="861.4" y="40.25" width="5" height="8" fill="white"/>
+<rect x="1065.0" y="40.25" width="5" height="8" fill="white"/>
+<rect x="861.4" y="69.0" width="5" height="8" fill="white"/>
+<rect x="1065.0" y="69.0" width="5" height="8" fill="white"/>
+<rect x="861.4" y="97.75" width="5" height="8" fill="white"/>
+<rect x="1065.0" y="97.75" width="5" height="8" fill="white"/>
+<text x="965.6999999999999" y="33.349999999999994" font-size="15" font-weight="500" fill="#555" text-anchor="middle">1970s    #24</text>
+<text x="965.6999999999999" y="65.55" font-size="23" font-weight="700" fill="#222" text-anchor="middle">教父</text>
+<text x="965.6999999999999" y="95.44999999999999" font-size="14.584615384615384" font-weight="400" fill="#222" text-anchor="middle">1972  /  9.3 分  /  175 min</text>
+</g>
+</g>
+<g transform="translate(76 910) rotate(-7) scale(1)">
+<g transform="translate(0 0) rotate(0) scale(1)">
+<rect x="0" y="0" width="1073" height="115" fill="#333"/>
+<rect x="12.0" y="6.0" width="190.6" height="103.0" fill="#eee"/>
+<rect x="3.0" y="11.5" width="5" height="8" fill="white"/>
+<rect x="206.6" y="11.5" width="5" height="8" fill="white"/>
+<rect x="3.0" y="40.25" width="5" height="8" fill="white"/>
+<rect x="206.6" y="40.25" width="5" height="8" fill="white"/>
+<rect x="3.0" y="69.0" width="5" height="8" fill="white"/>
+<rect x="206.6" y="69.0" width="5" height="8" fill="white"/>
+<rect x="3.0" y="97.75" width="5" height="8" fill="white"/>
+<rect x="206.6" y="97.75" width="5" height="8" fill="white"/>
+<text x="107.3" y="33.349999999999994" font-size="15" font-weight="500" fill="#555" text-anchor="middle">1980s    #26</text>
+<text x="107.3" y="65.55" font-size="23" font-weight="700" fill="#222" text-anchor="middle">末代皇帝</text>
+<text x="107.3" y="95.44999999999999" font-size="14.584615384615384" font-weight="400" fill="#222" text-anchor="middle">1987  /  9.3 分  /  163 min</text>
+<rect x="226.6" y="6.0" width="190.6" height="103.0" fill="#eee"/>
+<rect x="217.6" y="11.5" width="5" height="8" fill="white"/>
+<rect x="421.2" y="11.5" width="5" height="8" fill="white"/>
+<rect x="217.6" y="40.25" width="5" height="8" fill="white"/>
+<rect x="421.2" y="40.25" width="5" height="8" fill="white"/>
+<rect x="217.6" y="69.0" width="5" height="8" fill="white"/>
+<rect x="421.2" y="69.0" width="5" height="8" fill="white"/>
+<rect x="217.6" y="97.75" width="5" height="8" fill="white"/>
+<rect x="421.2" y="97.75" width="5" height="8" fill="white"/>
+<text x="321.9" y="33.349999999999994" font-size="15" font-weight="500" fill="#555" text-anchor="middle">1990s    #1</text>
+<text x="321.9" y="65.55" font-size="23" font-weight="700" fill="#222" text-anchor="middle">肖申克的救赎</text>
+<text x="321.9" y="95.44999999999999" font-size="14.584615384615384" font-weight="400" fill="#222" text-anchor="middle">1994  /  9.7 分  /  142 min</text>
+<rect x="441.2" y="6.0" width="190.6" height="103.0" fill="#eee"/>
+<rect x="432.2" y="11.5" width="5" height="8" fill="white"/>
+<rect x="635.8" y="11.5" width="5" height="8" fill="white"/>
+<rect x="432.2" y="40.25" width="5" height="8" fill="white"/>
+<rect x="635.8" y="40.25" width="5" height="8" fill="white"/>
+<rect x="432.2" y="69.0" width="5" height="8" fill="white"/>
+<rect x="635.8" y="69.0" width="5" height="8" fill="white"/>
+<rect x="432.2" y="97.75" width="5" height="8" fill="white"/>
+<rect x="635.8" y="97.75" width="5" height="8" fill="white"/>
+<text x="536.5" y="33.349999999999994" font-size="15" font-weight="500" fill="#555" text-anchor="middle">2000s    #5</text>
+<text x="536.5" y="65.55" font-size="23" font-weight="700" fill="#222" text-anchor="middle">千与千寻</text>
+<text x="536.5" y="95.44999999999999" font-size="14.584615384615384" font-weight="400" fill="#222" text-anchor="middle">2001  /  9.4 分  /  125 min</text>
+<rect x="655.8" y="6.0" width="190.6" height="103.0" fill="#eee"/>
+<rect x="646.8" y="11.5" width="5" height="8" fill="white"/>
+<rect x="850.4" y="11.5" width="5" height="8" fill="white"/>
+<rect x="646.8" y="40.25" width="5" height="8" fill="white"/>
+<rect x="850.4" y="40.25" width="5" height="8" fill="white"/>
+<rect x="646.8" y="69.0" width="5" height="8" fill="white"/>
+<rect x="850.4" y="69.0" width="5" height="8" fill="white"/>
+<rect x="646.8" y="97.75" width="5" height="8" fill="white"/>
+<rect x="850.4" y="97.75" width="5" height="8" fill="white"/>
+<text x="751.0999999999999" y="33.349999999999994" font-size="15" font-weight="500" fill="#555" text-anchor="middle">2010s    #6</text>
+<text x="751.0999999999999" y="65.55" font-size="23" font-weight="700" fill="#222" text-anchor="middle">星际穿越</text>
+<text x="751.0999999999999" y="95.44999999999999" font-size="14.584615384615384" font-weight="400" fill="#222" text-anchor="middle">2014  /  9.4 分  /  169 min</text>
+<rect x="870.4" y="6.0" width="190.6" height="103.0" fill="#eee"/>
+<rect x="861.4" y="11.5" width="5" height="8" fill="white"/>
+<rect x="1065.0" y="11.5" width="5" height="8" fill="white"/>
+<rect x="861.4" y="40.25" width="5" height="8" fill="white"/>
+<rect x="1065.0" y="40.25" width="5" height="8" fill="white"/>
+<rect x="861.4" y="69.0" width="5" height="8" fill="white"/>
+<rect x="1065.0" y="69.0" width="5" height="8" fill="white"/>
+<rect x="861.4" y="97.75" width="5" height="8" fill="white"/>
+<rect x="1065.0" y="97.75" width="5" height="8" fill="white"/>
+<text x="965.6999999999999" y="33.349999999999994" font-size="15" font-weight="500" fill="#555" text-anchor="middle">2020s    #79</text>
+<text x="965.6999999999999" y="65.55" font-size="23" font-weight="700" fill="#222" text-anchor="middle">还有明天</text>
+<text x="965.6999999999999" y="95.44999999999999" font-size="14.584615384615384" font-weight="400" fill="#222" text-anchor="middle">2023  /  9.3 分  /  118 min</text>
+</g>
+</g>
+<g transform="translate(46 1056) rotate(0) scale(1)">
+<path d="M0 0L348 0" fill="none" stroke="#333" stroke-width="2"/>
+<text x="0" y="33" font-size="21" font-weight="700" fill="#222" text-anchor="start">电影类型  /  前五</text>
+<text x="0" y="64.0" font-size="16" font-weight="400" fill="#222" text-anchor="start">剧情</text>
+<text x="348" y="64.0" font-size="17" font-weight="700" fill="#222" text-anchor="end">185</text>
+<rect x="0" y="71.0" width="319.125" height="8" fill="#555"/>
+<text x="0" y="96.0" font-size="16" font-weight="400" fill="#222" text-anchor="start">爱情</text>
+<text x="348" y="96.0" font-size="17" font-weight="700" fill="#222" text-anchor="end">55</text>
+<rect x="0" y="103.0" width="94.875" height="8" fill="#555"/>
+<text x="0" y="128.0" font-size="16" font-weight="400" fill="#222" text-anchor="start">喜剧</text>
+<text x="348" y="128.0" font-size="17" font-weight="700" fill="#222" text-anchor="end">54</text>
+<rect x="0" y="135.0" width="93.15" height="8" fill="#555"/>
+<text x="0" y="160.0" font-size="16" font-weight="400" fill="#222" text-anchor="start">冒险</text>
+<text x="348" y="160.0" font-size="17" font-weight="700" fill="#222" text-anchor="end">50</text>
+<rect x="0" y="167.0" width="86.25" height="8" fill="#555"/>
+<text x="0" y="192.0" font-size="16" font-weight="400" fill="#222" text-anchor="start">奇幻</text>
+<text x="348" y="192.0" font-size="17" font-weight="700" fill="#222" text-anchor="end">44</text>
+<rect x="0" y="199.0" width="75.9" height="8" fill="#555"/>
+</g>
+<g transform="translate(420 1056) rotate(0) scale(1)">
+<path d="M0 0L348 0" fill="none" stroke="#333" stroke-width="2"/>
+<text x="0" y="33" font-size="21" font-weight="700" fill="#222" text-anchor="start">制片地区  /  前五</text>
+<text x="0" y="64.0" font-size="16" font-weight="400" fill="#222" text-anchor="start">美国</text>
+<text x="348" y="64.0" font-size="17" font-weight="700" fill="#222" text-anchor="end">141</text>
+<rect x="0" y="71.0" width="243.225" height="8" fill="#555"/>
+<text x="0" y="96.0" font-size="16" font-weight="400" fill="#222" text-anchor="start">英国</text>
+<text x="348" y="96.0" font-size="17" font-weight="700" fill="#222" text-anchor="end">38</text>
+<rect x="0" y="103.0" width="65.55" height="8" fill="#555"/>
+<text x="0" y="128.0" font-size="16" font-weight="400" fill="#222" text-anchor="start">日本</text>
+<text x="348" y="128.0" font-size="17" font-weight="700" fill="#222" text-anchor="end">35</text>
+<rect x="0" y="135.0" width="60.375" height="8" fill="#555"/>
+<text x="0" y="160.0" font-size="16" font-weight="400" fill="#222" text-anchor="start">中国香港</text>
+<text x="348" y="160.0" font-size="17" font-weight="700" fill="#222" text-anchor="end">30</text>
+<rect x="0" y="167.0" width="51.75" height="8" fill="#555"/>
+<text x="0" y="192.0" font-size="16" font-weight="400" fill="#222" text-anchor="start">中国大陆</text>
+<text x="348" y="192.0" font-size="17" font-weight="700" fill="#222" text-anchor="end">26</text>
+<rect x="0" y="199.0" width="44.85" height="8" fill="#555"/>
+</g>
+<g transform="translate(794 1056) rotate(0) scale(1)">
+<path d="M0 0L348 0" fill="none" stroke="#333" stroke-width="2"/>
+<text x="0" y="33" font-size="21" font-weight="700" fill="#222" text-anchor="start">导演作品  /  前四</text>
+<text x="0" y="64.0" font-size="16" font-weight="400" fill="#222" text-anchor="start">宫崎骏</text>
+<text x="348" y="64.0" font-size="17" font-weight="700" fill="#222" text-anchor="end">8</text>
+<rect x="0" y="71.0" width="276.0" height="8" fill="#555"/>
+<text x="0" y="104.0" font-size="16" font-weight="400" fill="#222" text-anchor="start">克里斯托弗·诺兰</text>
+<text x="348" y="104.0" font-size="17" font-weight="700" fill="#222" text-anchor="end">6</text>
+<rect x="0" y="111.0" width="207.0" height="8" fill="#555"/>
+<text x="0" y="144.0" font-size="16" font-weight="400" fill="#222" text-anchor="start">史蒂文·斯皮尔伯格</text>
+<text x="348" y="144.0" font-size="17" font-weight="700" fill="#222" text-anchor="end">6</text>
+<rect x="0" y="151.0" width="207.0" height="8" fill="#555"/>
+<text x="0" y="184.0" font-size="16" font-weight="400" fill="#222" text-anchor="start">李安</text>
+<text x="348" y="184.0" font-size="17" font-weight="700" fill="#222" text-anchor="end">5</text>
+<rect x="0" y="191.0" width="172.5" height="8" fill="#555"/>
+</g>
+<g transform="translate(46 1311) rotate(0) scale(1)">
+<path d="M0 0L520 0" fill="none" stroke="#333" stroke-width="2"/>
+<text x="0" y="33" font-size="21" font-weight="700" fill="#222" text-anchor="start">评分与评价人数</text>
+<path d="M42 181.0L512 181.0" fill="none" stroke="#ccc" stroke-width="1"/>
+<text x="34" y="185.0" font-size="13" font-weight="400" fill="#555" text-anchor="end">0</text>
+<path d="M42 128.94117647058823L512 128.94117647058823" fill="none" stroke="#ccc" stroke-width="1"/>
+<text x="34" y="132.94117647058823" font-size="13" font-weight="400" fill="#555" text-anchor="end">150</text>
+<path d="M42 76.88235294117646L512 76.88235294117646" fill="none" stroke="#ccc" stroke-width="1"/>
+<text x="34" y="80.88235294117646" font-size="13" font-weight="400" fill="#555" text-anchor="end">300</text>
+<circle cx="499.99999999999966" cy="63.90082588235295" r="2.05" fill="#444"/>
+<circle cx="464.9999999999997" cy="95.1816194117647" r="2.05" fill="#444"/>
+<circle cx="429.99999999999983" cy="92.49743176470588" r="2.05" fill="#444"/>
+<circle cx="429.99999999999983" cy="95.10908411764706" r="2.05" fill="#444"/>
+<circle cx="395.0" cy="91.1566394117647" r="2.05" fill="#444"/>
+<circle cx="395.0" cy="102.95632705882353" r="2.05" fill="#444"/>
+<circle cx="429.99999999999983" cy="128.62299294117648" r="2.05" fill="#444"/>
+<circle cx="395.0" cy="91.02208470588235" r="2.05" fill="#444"/>
+<circle cx="395.0" cy="98.58355941176471" r="2.05" fill="#444"/>
+<circle cx="395.0" cy="109.14188705882353" r="2.05" fill="#444"/>
+<circle cx="429.99999999999983" cy="136.96073411764706" r="2.05" fill="#444"/>
+<circle cx="395.0" cy="126.56677352941176" r="2.05" fill="#444"/>
+<circle cx="360.0000000000001" cy="114.39611470588235" r="2.05" fill="#444"/>
+<circle cx="360.0000000000001" cy="98.4931505882353" r="2.05" fill="#444"/>
+<circle cx="324.9999999999996" cy="107.54295235294117" r="2.05" fill="#444"/>
+<circle cx="360.0000000000001" cy="127.68728764705882" r="2.05" fill="#444"/>
+<circle cx="360.0000000000001" cy="128.88103117647057" r="2.05" fill="#444"/>
+<circle cx="464.9999999999997" cy="154.14982882352942" r="2.05" fill="#444"/>
+<circle cx="360.0000000000001" cy="125.46874882352941" r="2.05" fill="#444"/>
+<circle cx="289.9999999999997" cy="109.95993941176471" r="2.05" fill="#444"/>
+<circle cx="324.9999999999996" cy="120.58143176470588" r="2.05" fill="#444"/>
+<circle cx="360.0000000000001" cy="144.45668411764706" r="2.05" fill="#444"/>
+<circle cx="360.0000000000001" cy="134.99190411764707" r="2.05" fill="#444"/>
+<circle cx="360.0000000000001" cy="141.6589388235294" r="2.05" fill="#444"/>
+<circle cx="324.9999999999996" cy="130.28842411764705" r="2.05" fill="#444"/>
+<circle cx="360.0000000000001" cy="144.45342176470587" r="2.05" fill="#444"/>
+<circle cx="289.9999999999997" cy="121.39150176470588" r="2.05" fill="#444"/>
+<circle cx="324.9999999999996" cy="131.1413211764706" r="2.05" fill="#444"/>
+<circle cx="360.0000000000001" cy="146.55170470588234" r="2.05" fill="#444"/>
+<circle cx="289.9999999999997" cy="108.50513823529411" r="2.05" fill="#444"/>
+<circle cx="324.9999999999996" cy="138.57559882352942" r="2.05" fill="#444"/>
+<circle cx="360.0000000000001" cy="148.6722688235294" r="2.05" fill="#444"/>
+<circle cx="254.99999999999986" cy="97.82804705882353" r="2.05" fill="#444"/>
+<circle cx="360.0000000000001" cy="152.6537623529412" r="2.05" fill="#444"/>
+<circle cx="254.99999999999986" cy="113.13472941176471" r="2.05" fill="#444"/>
+<circle cx="289.9999999999997" cy="127.81802470588235" r="2.05" fill="#444"/>
+<circle cx="360.0000000000001" cy="152.75593647058824" r="2.05" fill="#444"/>
+<circle cx="289.9999999999997" cy="134.9708029411765" r="2.05" fill="#444"/>
+<circle cx="395.0" cy="160.32379705882352" r="2.05" fill="#444"/>
+<circle cx="360.0000000000001" cy="153.5195005882353" r="2.05" fill="#444"/>
+<circle cx="289.9999999999997" cy="137.86551647058823" r="2.05" fill="#444"/>
+<circle cx="324.9999999999996" cy="145.29212411764706" r="2.05" fill="#444"/>
+<circle cx="360.0000000000001" cy="155.58033588235293" r="2.05" fill="#444"/>
+<circle cx="254.99999999999986" cy="119.23720352941177" r="2.05" fill="#444"/>
+<circle cx="289.9999999999997" cy="128.4351994117647" r="2.05" fill="#444"/>
+<circle cx="324.9999999999996" cy="149.38863294117647" r="2.05" fill="#444"/>
+<circle cx="324.9999999999996" cy="150.52278647058824" r="2.05" fill="#444"/>
+<circle cx="360.0000000000001" cy="154.35417705882352" r="2.05" fill="#444"/>
+<circle cx="220.0" cy="113.83335882352941" r="2.05" fill="#444"/>
+<circle cx="254.99999999999986" cy="132.6381511764706" r="2.05" fill="#444"/>
+<circle cx="289.9999999999997" cy="140.00388470588234" r="2.05" fill="#444"/>
+<circle cx="289.9999999999997" cy="144.7457494117647" r="2.05" fill="#444"/>
+<circle cx="395.0" cy="162.86905705882353" r="2.05" fill="#444"/>
+<circle cx="289.9999999999997" cy="147.18460117647058" r="2.05" fill="#444"/>
+<circle cx="289.9999999999997" cy="146.86985352941176" r="2.05" fill="#444"/>
+<circle cx="360.0000000000001" cy="158.1630782352941" r="2.05" fill="#444"/>
+<circle cx="289.9999999999997" cy="144.00689588235295" r="2.05" fill="#444"/>
+<circle cx="289.9999999999997" cy="146.9288188235294" r="2.05" fill="#444"/>
+<circle cx="324.9999999999996" cy="154.79393529411766" r="2.05" fill="#444"/>
+<circle cx="324.9999999999996" cy="155.03010882352942" r="2.05" fill="#444"/>
+<circle cx="324.9999999999996" cy="157.77642" r="2.05" fill="#444"/>
+<circle cx="254.99999999999986" cy="141.88157705882352" r="2.05" fill="#444"/>
+<circle cx="254.99999999999986" cy="146.1717794117647" r="2.05" fill="#444"/>
+<circle cx="289.9999999999997" cy="150.90642529411764" r="2.05" fill="#444"/>
+<circle cx="324.9999999999996" cy="158.27094411764705" r="2.05" fill="#444"/>
+<circle cx="220.0" cy="133.18976647058824" r="2.05" fill="#444"/>
+<circle cx="254.99999999999986" cy="146.4977023529412" r="2.05" fill="#444"/>
+<circle cx="289.9999999999997" cy="156.9050594117647" r="2.05" fill="#444"/>
+<circle cx="220.0" cy="133.88291235294116" r="2.05" fill="#444"/>
+<circle cx="289.9999999999997" cy="156.71914" r="2.05" fill="#444"/>
+<circle cx="289.9999999999997" cy="158.6377505882353" r="2.05" fill="#444"/>
+<circle cx="254.99999999999986" cy="149.19580705882353" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="125.03062176470588" r="2.05" fill="#444"/>
+<circle cx="220.0" cy="142.3924823529412" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="129.97610588235295" r="2.05" fill="#444"/>
+<circle cx="289.9999999999997" cy="155.1899988235294" r="2.05" fill="#444"/>
+<circle cx="220.0" cy="144.93541705882353" r="2.05" fill="#444"/>
+<circle cx="324.9999999999996" cy="164.35825176470587" r="2.05" fill="#444"/>
+<circle cx="360.0000000000001" cy="167.14700823529412" r="2.05" fill="#444"/>
+<circle cx="220.0" cy="143.06761588235292" r="2.05" fill="#444"/>
+<circle cx="220.0" cy="142.45498764705883" r="2.05" fill="#444"/>
+<circle cx="289.9999999999997" cy="159.62513294117647" r="2.05" fill="#444"/>
+<circle cx="220.0" cy="141.43064352941178" r="2.05" fill="#444"/>
+<circle cx="254.99999999999986" cy="152.03495647058824" r="2.05" fill="#444"/>
+<circle cx="220.0" cy="146.71086588235295" r="2.05" fill="#444"/>
+<circle cx="220.0" cy="146.8171005882353" r="2.05" fill="#444"/>
+<circle cx="289.9999999999997" cy="162.3001582352941" r="2.05" fill="#444"/>
+<circle cx="220.0" cy="148.24132588235295" r="2.05" fill="#444"/>
+<circle cx="254.99999999999986" cy="155.22279588235295" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="142.01245294117646" r="2.05" fill="#444"/>
+<circle cx="220.0" cy="147.07069647058825" r="2.05" fill="#444"/>
+<circle cx="220.0" cy="151.11625705882352" r="2.05" fill="#444"/>
+<circle cx="360.0000000000001" cy="168.62787352941177" r="2.05" fill="#444"/>
+<circle cx="220.0" cy="146.5576394117647" r="2.05" fill="#444"/>
+<circle cx="254.99999999999986" cy="155.89449352941176" r="2.05" fill="#444"/>
+<circle cx="360.0000000000001" cy="167.5586894117647" r="2.05" fill="#444"/>
+<circle cx="289.9999999999997" cy="164.19881294117647" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="143.16180764705882" r="2.05" fill="#444"/>
+<circle cx="254.99999999999986" cy="160.52051" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="137.47566529411765" r="2.05" fill="#444"/>
+<circle cx="289.9999999999997" cy="164.1510923529412" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="126.05767294117646" r="2.05" fill="#444"/>
+<circle cx="220.0" cy="157.17486294117646" r="2.05" fill="#444"/>
+<circle cx="220.0" cy="156.93001294117647" r="2.05" fill="#444"/>
+<circle cx="220.0" cy="151.91279176470587" r="2.05" fill="#444"/>
+<circle cx="324.9999999999996" cy="168.91020588235295" r="2.05" fill="#444"/>
+<circle cx="429.99999999999983" cy="173.28335529411765" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="140.3025982352941" r="2.05" fill="#444"/>
+<circle cx="220.0" cy="158.18150705882354" r="2.05" fill="#444"/>
+<circle cx="220.0" cy="158.97769470588236" r="2.05" fill="#444"/>
+<circle cx="220.0" cy="152.04262647058823" r="2.05" fill="#444"/>
+<circle cx="220.0" cy="157.55780764705884" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="152.29271705882354" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="152.26148176470588" r="2.05" fill="#444"/>
+<circle cx="289.9999999999997" cy="165.67315352941176" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="153.64048529411764" r="2.05" fill="#444"/>
+<circle cx="220.0" cy="158.67877294117648" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="148.2384105882353" r="2.05" fill="#444"/>
+<circle cx="220.0" cy="157.0644288235294" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="154.80691529411766" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="152.57768705882353" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="153.1731011764706" r="2.05" fill="#444"/>
+<circle cx="149.99999999999963" cy="141.5048794117647" r="2.05" fill="#444"/>
+<circle cx="220.0" cy="159.56429352941177" r="2.05" fill="#444"/>
+<circle cx="149.99999999999963" cy="147.33768882352942" r="2.05" fill="#444"/>
+<circle cx="220.0" cy="159.63047764705883" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="150.1600405882353" r="2.05" fill="#444"/>
+<circle cx="220.0" cy="162.0301811764706" r="2.05" fill="#444"/>
+<circle cx="149.99999999999963" cy="142.9453123529412" r="2.05" fill="#444"/>
+<circle cx="289.9999999999997" cy="167.7137205882353" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="151.40705764705882" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="152.14983294117647" r="2.05" fill="#444"/>
+<circle cx="149.99999999999963" cy="146.6060888235294" r="2.05" fill="#444"/>
+<circle cx="220.0" cy="160.60429" r="2.05" fill="#444"/>
+<circle cx="254.99999999999986" cy="165.51364529411765" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="153.56996294117647" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="152.5691494117647" r="2.05" fill="#444"/>
+<circle cx="289.9999999999997" cy="168.18044529411765" r="2.05" fill="#444"/>
+<circle cx="149.99999999999963" cy="145.03356529411764" r="2.05" fill="#444"/>
+<circle cx="254.99999999999986" cy="164.1726794117647" r="2.05" fill="#444"/>
+<circle cx="324.9999999999996" cy="169.9833811764706" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="156.2342988235294" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="156.31922411764705" r="2.05" fill="#444"/>
+<circle cx="220.0" cy="162.5355682352941" r="2.05" fill="#444"/>
+<circle cx="114.99999999999974" cy="132.9862511764706" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="158.18070882352941" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="151.59495529411765" r="2.05" fill="#444"/>
+<circle cx="149.99999999999963" cy="143.8850088235294" r="2.05" fill="#444"/>
+<circle cx="254.99999999999986" cy="165.41598294117648" r="2.05" fill="#444"/>
+<circle cx="254.99999999999986" cy="166.07560294117647" r="2.05" fill="#444"/>
+<circle cx="289.9999999999997" cy="164.45452588235293" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="154.61207647058825" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="159.18641588235295" r="2.05" fill="#444"/>
+<circle cx="360.0000000000001" cy="172.50535352941176" r="2.05" fill="#444"/>
+<circle cx="114.99999999999974" cy="127.23805470588235" r="2.05" fill="#444"/>
+<circle cx="220.0" cy="164.32045705882354" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="155.49166235294118" r="2.05" fill="#444"/>
+<circle cx="149.99999999999963" cy="140.23572000000001" r="2.05" fill="#444"/>
+<circle cx="254.99999999999986" cy="168.1585111764706" r="2.05" fill="#444"/>
+<circle cx="395.0" cy="174.41643294117648" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="158.7923305882353" r="2.05" fill="#444"/>
+<circle cx="429.99999999999983" cy="174.91848823529412" r="2.05" fill="#444"/>
+<circle cx="79.99999999999987" cy="124.38648058823529" r="2.05" fill="#444"/>
+<circle cx="149.99999999999963" cy="150.52198823529412" r="2.05" fill="#444"/>
+<circle cx="254.99999999999986" cy="168.19026705882354" r="2.05" fill="#444"/>
+<circle cx="149.99999999999963" cy="155.57193705882352" r="2.05" fill="#444"/>
+<circle cx="254.99999999999986" cy="167.55653764705883" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="158.41882588235293" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="163.32051117647057" r="2.05" fill="#444"/>
+<circle cx="149.99999999999963" cy="155.1722294117647" r="2.05" fill="#444"/>
+<circle cx="220.0" cy="164.14130529411764" r="2.05" fill="#444"/>
+<circle cx="149.99999999999963" cy="141.2126905882353" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="160.65162882352942" r="2.05" fill="#444"/>
+<circle cx="149.99999999999963" cy="148.37612352941176" r="2.05" fill="#444"/>
+<circle cx="149.99999999999963" cy="159.0708105882353" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="163.00461823529412" r="2.05" fill="#444"/>
+<circle cx="149.99999999999963" cy="148.37768529411764" r="2.05" fill="#444"/>
+<circle cx="114.99999999999974" cy="148.0766117647059" r="2.05" fill="#444"/>
+<circle cx="289.9999999999997" cy="171.3257005882353" r="2.05" fill="#444"/>
+<circle cx="220.0" cy="167.1092482352941" r="2.05" fill="#444"/>
+<circle cx="220.0" cy="166.67077411764706" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="163.93362529411763" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="162.2868311764706" r="2.05" fill="#444"/>
+<circle cx="149.99999999999963" cy="158.89016647058824" r="2.05" fill="#444"/>
+<circle cx="254.99999999999986" cy="169.16133764705882" r="2.05" fill="#444"/>
+<circle cx="149.99999999999963" cy="155.62205235294118" r="2.05" fill="#444"/>
+<circle cx="220.0" cy="167.06062529411764" r="2.05" fill="#444"/>
+<circle cx="114.99999999999974" cy="159.40457705882352" r="2.05" fill="#444"/>
+<circle cx="79.99999999999987" cy="143.88726470588236" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="163.6418876470588" r="2.05" fill="#444"/>
+<circle cx="360.0000000000001" cy="174.0153717647059" r="2.05" fill="#444"/>
+<circle cx="149.99999999999963" cy="159.23476117647058" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="162.30043588235293" r="2.05" fill="#444"/>
+<circle cx="220.0" cy="167.58624588235296" r="2.05" fill="#444"/>
+<circle cx="149.99999999999963" cy="149.3513588235294" r="2.05" fill="#444"/>
+<circle cx="254.99999999999986" cy="170.48449941176472" r="2.05" fill="#444"/>
+<circle cx="149.99999999999963" cy="156.69335352941175" r="2.05" fill="#444"/>
+<circle cx="220.0" cy="167.90772647058824" r="2.05" fill="#444"/>
+<circle cx="324.9999999999996" cy="173.2060305882353" r="2.05" fill="#444"/>
+<circle cx="149.99999999999963" cy="159.43841529411765" r="2.05" fill="#444"/>
+<circle cx="114.99999999999974" cy="157.27519764705883" r="2.05" fill="#444"/>
+<circle cx="45.0" cy="140.52058588235295" r="2.05" fill="#444"/>
+<circle cx="114.99999999999974" cy="150.9180517647059" r="2.05" fill="#444"/>
+<circle cx="149.99999999999963" cy="161.65983470588236" r="2.05" fill="#444"/>
+<circle cx="114.99999999999974" cy="148.03614470588235" r="2.05" fill="#444"/>
+<circle cx="149.99999999999963" cy="161.08857588235293" r="2.05" fill="#444"/>
+<circle cx="149.99999999999963" cy="162.54039235294118" r="2.05" fill="#444"/>
+<circle cx="149.99999999999963" cy="158.98217176470587" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="167.20694529411765" r="2.05" fill="#444"/>
+<circle cx="220.0" cy="168.65272294117648" r="2.05" fill="#444"/>
+<circle cx="114.99999999999974" cy="156.42969294117648" r="2.05" fill="#444"/>
+<circle cx="220.0" cy="167.62397117647058" r="2.05" fill="#444"/>
+<circle cx="114.99999999999974" cy="152.5821294117647" r="2.05" fill="#444"/>
+<circle cx="149.99999999999963" cy="160.76928176470588" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="167.13871352941177" r="2.05" fill="#444"/>
+<circle cx="114.99999999999974" cy="156.02141294117646" r="2.05" fill="#444"/>
+<circle cx="360.0000000000001" cy="174.77813764705883" r="2.05" fill="#444"/>
+<circle cx="114.99999999999974" cy="156.31533705882353" r="2.05" fill="#444"/>
+<circle cx="114.99999999999974" cy="159.66896647058823" r="2.05" fill="#444"/>
+<circle cx="114.99999999999974" cy="158.51239294117647" r="2.05" fill="#444"/>
+<circle cx="114.99999999999974" cy="151.05510529411765" r="2.05" fill="#444"/>
+<circle cx="149.99999999999963" cy="162.77684352941176" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="168.27456764705883" r="2.05" fill="#444"/>
+<circle cx="79.99999999999987" cy="143.92436529411765" r="2.05" fill="#444"/>
+<circle cx="149.99999999999963" cy="163.03394470588236" r="2.05" fill="#444"/>
+<circle cx="114.99999999999974" cy="160.45876823529412" r="2.05" fill="#444"/>
+<circle cx="114.99999999999974" cy="156.26133470588235" r="2.05" fill="#444"/>
+<circle cx="114.99999999999974" cy="155.99111470588235" r="2.05" fill="#444"/>
+<circle cx="220.0" cy="170.38267235294117" r="2.05" fill="#444"/>
+<circle cx="149.99999999999963" cy="165.32213823529412" r="2.05" fill="#444"/>
+<circle cx="114.99999999999974" cy="157.44150823529412" r="2.05" fill="#444"/>
+<circle cx="79.99999999999987" cy="150.88876" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="168.20706470588235" r="2.05" fill="#444"/>
+<circle cx="79.99999999999987" cy="150.96004588235294" r="2.05" fill="#444"/>
+<circle cx="79.99999999999987" cy="154.33918411764705" r="2.05" fill="#444"/>
+<circle cx="149.99999999999963" cy="164.73425529411765" r="2.05" fill="#444"/>
+<circle cx="79.99999999999987" cy="152.47631117647057" r="2.05" fill="#444"/>
+<circle cx="114.99999999999974" cy="153.94100352941177" r="2.05" fill="#444"/>
+<circle cx="149.99999999999963" cy="166.61947882352942" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="169.20458117647058" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="169.60140823529412" r="2.05" fill="#444"/>
+<circle cx="114.99999999999974" cy="159.76336647058824" r="2.05" fill="#444"/>
+<circle cx="114.99999999999974" cy="159.99912352941178" r="2.05" fill="#444"/>
+<circle cx="149.99999999999963" cy="166.20328588235293" r="2.05" fill="#444"/>
+<circle cx="254.99999999999986" cy="173.0397894117647" r="2.05" fill="#444"/>
+<circle cx="114.99999999999974" cy="160.05642294117646" r="2.05" fill="#444"/>
+<circle cx="149.99999999999963" cy="166.01951823529413" r="2.05" fill="#444"/>
+<circle cx="220.0" cy="171.11101" r="2.05" fill="#444"/>
+<circle cx="185.0000000000001" cy="169.95284" r="2.05" fill="#444"/>
+<circle cx="114.99999999999974" cy="163.43042470588236" r="2.05" fill="#444"/>
+<text x="0" y="210" font-size="14" font-weight="400" fill="#222" text-anchor="start">纵轴  万人     横轴  8.4 至 9.7 分</text>
+</g>
+<g transform="translate(607 1311) rotate(0) scale(1)">
+<path d="M0 0L535 0" fill="none" stroke="#333" stroke-width="2"/>
+<text x="0" y="33" font-size="21" font-weight="700" fill="#222" text-anchor="start">片长分布  /  分钟</text>
+<text x="0" y="64.0" font-size="16" font-weight="400" fill="#222" text-anchor="start">&lt;90</text>
+<text x="535" y="64.0" font-size="17" font-weight="700" fill="#222" text-anchor="end">18</text>
+<rect x="0" y="71.0" width="79.8" height="8" fill="#555"/>
+<text x="0" y="95.4" font-size="16" font-weight="400" fill="#222" text-anchor="start">90 至不足120</text>
+<text x="535" y="95.4" font-size="17" font-weight="700" fill="#222" text-anchor="end">110</text>
+<rect x="0" y="102.4" width="487.6666666666667" height="8" fill="#555"/>
+<text x="0" y="126.8" font-size="16" font-weight="400" fill="#222" text-anchor="start">120 至不足150</text>
+<text x="535" y="126.8" font-size="17" font-weight="700" fill="#222" text-anchor="end">84</text>
+<rect x="0" y="133.8" width="372.4" height="8" fill="#555"/>
+<text x="0" y="158.2" font-size="16" font-weight="400" fill="#222" text-anchor="start">150 至不足180</text>
+<text x="535" y="158.2" font-size="17" font-weight="700" fill="#222" text-anchor="end">29</text>
+<rect x="0" y="165.2" width="128.56666666666666" height="8" fill="#555"/>
+<text x="0" y="189.6" font-size="16" font-weight="400" fill="#222" text-anchor="start">≥180</text>
+<text x="535" y="189.6" font-size="17" font-weight="700" fill="#222" text-anchor="end">9</text>
+<rect x="0" y="196.6" width="39.9" height="8" fill="#555"/>
+</g>
+</svg>

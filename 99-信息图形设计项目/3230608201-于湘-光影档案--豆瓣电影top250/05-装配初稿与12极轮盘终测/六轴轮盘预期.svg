@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="1010" font-family="Noto Sans CJK SC,sans-serif"><rect x="0" y="0" width="1460" height="1010" fill="#F7EFE0"/>
+<path d="M55 47L1405 47" fill="none" stroke="#B43B24" stroke-width="5" />
+<text x="55" y="111" font-size="44" font-weight="900" text-anchor="start" fill="#B43B24">光影档案</text>
+<text x="260" y="110" font-size="38" font-weight="800" text-anchor="start" fill="#302823">六轴信息轮盘预期</text>
+<text x="1404" y="105" font-size="22" font-weight="600" text-anchor="end" fill="#76614D">01   /   设计目标     ·     未评分</text>
+<path d="M55 144L1405 144" fill="none" stroke="#76614D" stroke-width="1" />
+<text x="388" y="207" font-size="22" font-weight="700" text-anchor="middle" fill="#B43B24">深入阅读</text>
+<text x="388" y="868" font-size="22" font-weight="700" text-anchor="middle" fill="#302823">直观阅读</text>
+<circle cx="388" cy="528" r="215" fill="none" stroke="#DDCEB8" stroke-width="2"/>
+<circle cx="388" cy="528" r="208" fill="none" stroke="#DDCEB8" stroke-width="2"/>
+<circle cx="388" cy="528" r="137" fill="none" stroke="#DDCEB8" stroke-width="2"/>
+<path d="M388 528L180.3259473478503 472.35390530295814" fill="none" stroke="#B43B24" stroke-width="1.8" />
+<circle cx="180.3259473478503" cy="472.35390530295814" r="20" fill="#B43B24"/>
+<text x="180.3259473478503" y="479.35390530295814" font-size="18" font-weight="700" text-anchor="middle" fill="#F7EFE0">01</text>
+<text x="122.3703977705062" y="465.8247625968069" font-size="28" font-weight="800" text-anchor="middle" fill="#B43B24">抽象</text>
+<path d="M388 528L235.97204204489225 375.9720420448923" fill="none" stroke="#B43B24" stroke-width="1.8" />
+<circle cx="235.97204204489225" cy="375.9720420448923" r="20" fill="#B43B24"/>
+<text x="235.97204204489225" y="382.9720420448923" font-size="18" font-weight="700" text-anchor="middle" fill="#F7EFE0">02</text>
+<text x="193.5456351736994" y="342.54563517369945" font-size="28" font-weight="800" text-anchor="middle" fill="#B43B24">实用</text>
+<path d="M388 528L332.3539053029581 320.3259473478503" fill="none" stroke="#B43B24" stroke-width="1.8" />
+<circle cx="332.3539053029581" cy="320.3259473478503" r="20" fill="#B43B24"/>
+<text x="332.3539053029581" y="327.3259473478503" font-size="18" font-weight="700" text-anchor="middle" fill="#F7EFE0">03</text>
+<text x="316.8247625968068" y="271.3703977705062" font-size="28" font-weight="800" text-anchor="middle" fill="#B43B24">致密</text>
+<path d="M388 528L443.64609469704203 320.32594734785033" fill="none" stroke="#B43B24" stroke-width="1.8" />
+<circle cx="443.64609469704203" cy="320.32594734785033" r="20" fill="#B43B24"/>
+<text x="443.64609469704203" y="327.32594734785033" font-size="18" font-weight="700" text-anchor="middle" fill="#F7EFE0">04</text>
+<text x="459.1752374031933" y="271.37039777050626" font-size="28" font-weight="800" text-anchor="middle" fill="#B43B24">多维</text>
+<path d="M388 528L540.0279579551077 375.97204204489225" fill="none" stroke="#B43B24" stroke-width="1.8" />
+<circle cx="540.0279579551077" cy="375.97204204489225" r="20" fill="#B43B24"/>
+<text x="540.0279579551077" y="382.97204204489225" font-size="18" font-weight="700" text-anchor="middle" fill="#F7EFE0">05</text>
+<text x="582.4543648263005" y="342.5456351736994" font-size="28" font-weight="800" text-anchor="middle" fill="#B43B24">创新</text>
+<path d="M388 528L595.6740526521497 472.3539053029581" fill="none" stroke="#B43B24" stroke-width="1.8" />
+<circle cx="595.6740526521497" cy="472.3539053029581" r="20" fill="#B43B24"/>
+<text x="595.6740526521497" y="479.3539053029581" font-size="18" font-weight="700" text-anchor="middle" fill="#F7EFE0">06</text>
+<text x="653.6296022294938" y="465.8247625968068" font-size="28" font-weight="800" text-anchor="middle" fill="#B43B24">简洁</text>
+<path d="M388 528L595.6740526521497 583.6460946970418" fill="none" stroke="#302823" stroke-width="1.8" />
+<circle cx="595.6740526521497" cy="583.6460946970418" r="20" fill="#302823"/>
+<text x="595.6740526521497" y="590.6460946970418" font-size="18" font-weight="700" text-anchor="middle" fill="#F7EFE0">01</text>
+<text x="653.6296022294938" y="608.175237403193" font-size="28" font-weight="800" text-anchor="middle" fill="#302823">模拟</text>
+<path d="M388 528L540.0279579551079 680.0279579551075" fill="none" stroke="#302823" stroke-width="1.8" />
+<circle cx="540.0279579551079" cy="680.0279579551075" r="20" fill="#302823"/>
+<text x="540.0279579551079" y="687.0279579551075" font-size="18" font-weight="700" text-anchor="middle" fill="#F7EFE0">02</text>
+<text x="582.4543648263008" y="731.4543648263003" font-size="28" font-weight="800" text-anchor="middle" fill="#302823">修饰</text>
+<path d="M388 528L443.646094697042 735.6740526521497" fill="none" stroke="#302823" stroke-width="1.8" />
+<circle cx="443.646094697042" cy="735.6740526521497" r="20" fill="#302823"/>
+<text x="443.646094697042" y="742.6740526521497" font-size="18" font-weight="700" text-anchor="middle" fill="#F7EFE0">03</text>
+<text x="459.1752374031932" y="802.6296022294938" font-size="28" font-weight="800" text-anchor="middle" fill="#302823">稀疏</text>
+<path d="M388 528L332.35390530295814 735.6740526521497" fill="none" stroke="#302823" stroke-width="1.8" />
+<circle cx="332.35390530295814" cy="735.6740526521497" r="20" fill="#302823"/>
+<text x="332.35390530295814" y="742.6740526521497" font-size="18" font-weight="700" text-anchor="middle" fill="#F7EFE0">04</text>
+<text x="316.824762596807" y="802.6296022294938" font-size="28" font-weight="800" text-anchor="middle" fill="#302823">一维</text>
+<path d="M388 528L235.9720420448922 680.0279579551077" fill="none" stroke="#302823" stroke-width="1.8" />
+<circle cx="235.9720420448922" cy="680.0279579551077" r="20" fill="#302823"/>
+<text x="235.9720420448922" y="687.0279579551077" font-size="18" font-weight="700" text-anchor="middle" fill="#F7EFE0">05</text>
+<text x="193.54563517369934" y="731.4543648263004" font-size="28" font-weight="800" text-anchor="middle" fill="#302823">通用</text>
+<path d="M388 528L180.3259473478503 583.6460946970419" fill="none" stroke="#302823" stroke-width="1.8" />
+<circle cx="180.3259473478503" cy="583.6460946970419" r="20" fill="#302823"/>
+<text x="180.3259473478503" y="590.6460946970419" font-size="18" font-weight="700" text-anchor="middle" fill="#F7EFE0">06</text>
+<text x="122.3703977705062" y="608.1752374031933" font-size="28" font-weight="800" text-anchor="middle" fill="#302823">冗余</text>
+<circle cx="388" cy="528" r="88" fill="#F7EFE0"/>
+<circle cx="388" cy="528" r="79" fill="#302823"/>
+<text x="388" y="525" font-size="29" font-weight="700" text-anchor="middle" fill="#F7EFE0">六轴</text>
+<text x="388" y="558" font-size="20" font-weight="400" text-anchor="middle" fill="#F7EFE0">十二端点</text>
+<text x="743" y="213" font-size="23" font-weight="800" text-anchor="start" fill="#B43B24">01</text>
+<text x="795" y="213" font-size="23" font-weight="800" text-anchor="start" fill="#302823">抽象 / 模拟</text>
+<text x="1400" y="213" font-size="21" font-weight="600" text-anchor="end" fill="#B43B24">抽象统计，具象选片</text>
+<text x="795" y="259" font-size="21" font-weight="400" text-anchor="start" fill="#302823">图表用柱长比数量，胶片用场景帮助认片。</text>
+<path d="M743 288L1400 288" fill="none" stroke="#DDCEB8" stroke-width="1" />
+<text x="743" y="329" font-size="23" font-weight="800" text-anchor="start" fill="#B43B24">02</text>
+<text x="795" y="329" font-size="23" font-weight="800" text-anchor="start" fill="#302823">实用 / 修饰</text>
+<text x="1400" y="329" font-size="21" font-weight="600" text-anchor="end" fill="#B43B24">先读清数字，再看装饰</text>
+<text x="795" y="375" font-size="21" font-weight="400" text-anchor="start" fill="#302823">实用优先，票根和胶片帮助分区，不遮挡标数。</text>
+<path d="M743 404L1400 404" fill="none" stroke="#DDCEB8" stroke-width="1" />
+<text x="743" y="445" font-size="23" font-weight="800" text-anchor="start" fill="#B43B24">03</text>
+<text x="795" y="445" font-size="23" font-weight="800" text-anchor="start" fill="#302823">致密 / 稀疏</text>
+<text x="1400" y="445" font-size="21" font-weight="600" text-anchor="end" fill="#B43B24">主图留白，片目紧凑</text>
+<text x="795" y="491" font-size="21" font-weight="400" text-anchor="start" fill="#302823">前两名的差距单独突出，十部电影集中在中段。</text>
+<path d="M743 520L1400 520" fill="none" stroke="#DDCEB8" stroke-width="1" />
+<text x="743" y="561" font-size="23" font-weight="800" text-anchor="start" fill="#B43B24">04</text>
+<text x="795" y="561" font-size="23" font-weight="800" text-anchor="start" fill="#302823">多维 / 一维</text>
+<text x="1400" y="561" font-size="21" font-weight="600" text-anchor="end" fill="#B43B24">从一个问题进入多个维度</text>
+<text x="795" y="607" font-size="21" font-weight="400" text-anchor="start" fill="#302823">先比年代部数，再查类型、地区、导演与片长。</text>
+<path d="M743 636L1400 636" fill="none" stroke="#DDCEB8" stroke-width="1" />
+<text x="743" y="677" font-size="23" font-weight="800" text-anchor="start" fill="#B43B24">05</text>
+<text x="795" y="677" font-size="23" font-weight="800" text-anchor="start" fill="#302823">创新 / 通用</text>
+<text x="1400" y="677" font-size="21" font-weight="600" text-anchor="end" fill="#B43B24">路径有变化，尺度要熟悉</text>
+<text x="795" y="723" font-size="21" font-weight="400" text-anchor="start" fill="#302823">折返胶片引导阅读，数量仍用常见条形和柱形。</text>
+<path d="M743 752L1400 752" fill="none" stroke="#DDCEB8" stroke-width="1" />
+<text x="743" y="793" font-size="23" font-weight="800" text-anchor="start" fill="#B43B24">06</text>
+<text x="795" y="793" font-size="23" font-weight="800" text-anchor="start" fill="#302823">简洁 / 冗余</text>
+<text x="1400" y="793" font-size="21" font-weight="600" text-anchor="end" fill="#B43B24">结论简短，必要处再提示</text>
+<text x="795" y="839" font-size="21" font-weight="400" text-anchor="start" fill="#302823">标题点题，片名旁重复年份，底部交代统计边界。</text>
+<path d="M743 868L1400 868" fill="none" stroke="#DDCEB8" stroke-width="1" />
+<path d="M55 910L1405 910" fill="none" stroke="#76614D" stroke-width="1" />
+<text x="55" y="958" font-size="21" font-weight="500" text-anchor="start" fill="#302823">读法   /   同号两端连成一条轴。颜色区分阅读方向，圆点等距，不代表分值。终测时由本人给十二个端点分别打分。</text>
+</svg>

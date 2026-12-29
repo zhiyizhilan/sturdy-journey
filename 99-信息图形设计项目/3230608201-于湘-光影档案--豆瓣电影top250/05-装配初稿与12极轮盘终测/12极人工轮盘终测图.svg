@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1040" font-family="Noto Sans CJK SC,sans-serif"><rect width="1500" height="1040" fill="#F7EFE0"/>
+<path d="M55 44L1445 44" stroke="#B43B24" stroke-width="6"/>
+<text x="55" y="120" fill="#B43B24" font-size="52" font-weight="900" text-anchor="start">光影档案</text>
+<text x="303" y="118" fill="#302823" font-size="33" font-weight="700" text-anchor="start">豆瓣电影 top250   /   十二极信息轮盘终测</text>
+<text x="1440" y="115" fill="#302823" font-size="24" font-weight="600" text-anchor="end">V2    ·    人工评分</text>
+<path d="M55 150L1445 150" stroke="#E2D6C3" stroke-width="2"/>
+<g id="pole1">
+<path fill="#B43B24" d="M353.01 544.53 A84 84 0 0 1 363.53 505.28 L332.05 487.82 A120 120 0 0 0 317.02 543.91 Z"/>
+<path fill="#B43B24" d="M312.02 543.82 A125 125 0 0 1 327.67 485.40 L296.19 467.95 A161 161 0 0 0 276.02 543.19 Z"/>
+<path fill="#B43B24" d="M271.03 543.10 A166 166 0 0 1 291.81 465.52 L260.33 448.07 A202 202 0 0 0 235.03 542.47 Z"/>
+<path fill="#B43B24" d="M230.03 542.39 A207 207 0 0 1 255.95 445.64 L224.47 428.19 A243 243 0 0 0 194.04 541.76 Z"/>
+<path fill="#E2D6C3" d="M189.04 541.67 A248 248 0 0 1 220.09 425.77 L188.61 408.31 A284 284 0 0 0 153.04 541.04 Z"/>
+<text x="106.65" y="466.48" fill="#B43B24" font-size="26" font-weight="700" text-anchor="middle">抽象 4</text>
+</g>
+<g id="pole2">
+<path fill="#B43B24" d="M365.00 502.74 A84 84 0 0 1 393.74 474.00 L375.20 443.14 A120 120 0 0 0 334.14 484.20 Z"/>
+<path fill="#B43B24" d="M329.85 481.62 A125 125 0 0 1 372.62 438.85 L354.08 408.00 A161 161 0 0 0 299.00 463.08 Z"/>
+<path fill="#B43B24" d="M294.71 460.50 A166 166 0 0 1 351.50 403.71 L332.96 372.85 A202 202 0 0 0 263.85 441.96 Z"/>
+<path fill="#E2D6C3" d="M259.57 439.39 A207 207 0 0 1 330.39 368.57 L311.85 337.71 A243 243 0 0 0 228.71 420.85 Z"/>
+<path fill="#E2D6C3" d="M224.42 418.27 A248 248 0 0 1 309.27 333.42 L290.73 302.56 A284 284 0 0 0 193.56 399.73 Z"/>
+<text x="195.17" y="313.17" fill="#B43B24" font-size="26" font-weight="700" text-anchor="middle">实用 3</text>
+</g>
+<g id="pole3">
+<path fill="#B43B24" d="M396.28 472.53 A84 84 0 0 1 435.53 462.01 L434.91 426.02 A120 120 0 0 0 378.82 441.05 Z"/>
+<path fill="#B43B24" d="M376.40 436.67 A125 125 0 0 1 434.82 421.02 L434.19 385.02 A161 161 0 0 0 358.95 405.19 Z"/>
+<path fill="#B43B24" d="M356.52 400.81 A166 166 0 0 1 434.10 380.03 L433.47 344.03 A202 202 0 0 0 339.07 369.33 Z"/>
+<path fill="#E2D6C3" d="M336.64 364.95 A207 207 0 0 1 433.39 339.03 L432.76 303.04 A243 243 0 0 0 319.19 333.47 Z"/>
+<path fill="#E2D6C3" d="M316.77 329.09 A248 248 0 0 1 432.67 298.04 L432.04 262.04 A284 284 0 0 0 299.31 297.61 Z"/>
+<text x="348.48" y="224.65" fill="#B43B24" font-size="26" font-weight="700" text-anchor="middle">致密 3</text>
+</g>
+<g id="pole4">
+<path fill="#B43B24" d="M438.47 462.01 A84 84 0 0 1 477.72 472.53 L495.18 441.05 A120 120 0 0 0 439.09 426.02 Z"/>
+<path fill="#B43B24" d="M439.18 421.02 A125 125 0 0 1 497.60 436.67 L515.05 405.19 A161 161 0 0 0 439.81 385.02 Z"/>
+<path fill="#B43B24" d="M439.90 380.03 A166 166 0 0 1 517.48 400.81 L534.93 369.33 A202 202 0 0 0 440.53 344.03 Z"/>
+<path fill="#B43B24" d="M440.61 339.03 A207 207 0 0 1 537.36 364.95 L554.81 333.47 A243 243 0 0 0 441.24 303.04 Z"/>
+<path fill="#E2D6C3" d="M441.33 298.04 A248 248 0 0 1 557.23 329.09 L574.69 297.61 A284 284 0 0 0 441.96 262.04 Z"/>
+<text x="525.52" y="224.65" fill="#B43B24" font-size="26" font-weight="700" text-anchor="middle">多维 4</text>
+</g>
+<g id="pole5">
+<path fill="#B43B24" d="M480.26 474.00 A84 84 0 0 1 509.00 502.74 L539.86 484.20 A120 120 0 0 0 498.80 443.14 Z"/>
+<path fill="#B43B24" d="M501.38 438.85 A125 125 0 0 1 544.15 481.62 L575.00 463.08 A161 161 0 0 0 519.92 408.00 Z"/>
+<path fill="#E2D6C3" d="M522.50 403.71 A166 166 0 0 1 579.29 460.50 L610.15 441.96 A202 202 0 0 0 541.04 372.85 Z"/>
+<path fill="#E2D6C3" d="M543.61 368.57 A207 207 0 0 1 614.43 439.39 L645.29 420.85 A243 243 0 0 0 562.15 337.71 Z"/>
+<path fill="#E2D6C3" d="M564.73 333.42 A248 248 0 0 1 649.58 418.27 L680.44 399.73 A284 284 0 0 0 583.27 302.56 Z"/>
+<text x="678.83" y="313.17" fill="#B43B24" font-size="26" font-weight="700" text-anchor="middle">创新 2</text>
+</g>
+<g id="pole6">
+<path fill="#B43B24" d="M510.47 505.28 A84 84 0 0 1 520.99 544.53 L556.98 543.91 A120 120 0 0 0 541.95 487.82 Z"/>
+<path fill="#B43B24" d="M546.33 485.40 A125 125 0 0 1 561.98 543.82 L597.98 543.19 A161 161 0 0 0 577.81 467.95 Z"/>
+<path fill="#B43B24" d="M582.19 465.52 A166 166 0 0 1 602.97 543.10 L638.97 542.47 A202 202 0 0 0 613.67 448.07 Z"/>
+<path fill="#B43B24" d="M618.05 445.64 A207 207 0 0 1 643.97 542.39 L679.96 541.76 A243 243 0 0 0 649.53 428.19 Z"/>
+<path fill="#E2D6C3" d="M653.91 425.77 A248 248 0 0 1 684.96 541.67 L720.96 541.04 A284 284 0 0 0 685.39 408.31 Z"/>
+<text x="767.35" y="466.48" fill="#B43B24" font-size="26" font-weight="700" text-anchor="middle">简洁 4</text>
+</g>
+<g id="pole7">
+<path fill="#302823" d="M520.99 547.47 A84 84 0 0 1 510.47 586.72 L541.95 604.18 A120 120 0 0 0 556.98 548.09 Z"/>
+<path fill="#302823" d="M561.98 548.18 A125 125 0 0 1 546.33 606.60 L577.81 624.05 A161 161 0 0 0 597.98 548.81 Z"/>
+<path fill="#302823" d="M602.97 548.90 A166 166 0 0 1 582.19 626.48 L613.67 643.93 A202 202 0 0 0 638.97 549.53 Z"/>
+<path fill="#302823" d="M643.97 549.61 A207 207 0 0 1 618.05 646.36 L649.53 663.81 A243 243 0 0 0 679.96 550.24 Z"/>
+<path fill="#E2D6C3" d="M684.96 550.33 A248 248 0 0 1 653.91 666.23 L685.39 683.69 A284 284 0 0 0 720.96 550.96 Z"/>
+<text x="767.35" y="643.52" fill="#302823" font-size="26" font-weight="700" text-anchor="middle">模拟 4</text>
+</g>
+<g id="pole8">
+<path fill="#302823" d="M509.00 589.26 A84 84 0 0 1 480.26 618.00 L498.80 648.86 A120 120 0 0 0 539.86 607.80 Z"/>
+<path fill="#302823" d="M544.15 610.38 A125 125 0 0 1 501.38 653.15 L519.92 684.00 A161 161 0 0 0 575.00 628.92 Z"/>
+<path fill="#302823" d="M579.29 631.50 A166 166 0 0 1 522.50 688.29 L541.04 719.15 A202 202 0 0 0 610.15 650.04 Z"/>
+<path fill="#E2D6C3" d="M614.43 652.61 A207 207 0 0 1 543.61 723.43 L562.15 754.29 A243 243 0 0 0 645.29 671.15 Z"/>
+<path fill="#E2D6C3" d="M649.58 673.73 A248 248 0 0 1 564.73 758.58 L583.27 789.44 A284 284 0 0 0 680.44 692.27 Z"/>
+<text x="678.83" y="796.83" fill="#302823" font-size="26" font-weight="700" text-anchor="middle">修饰 3</text>
+</g>
+<g id="pole9">
+<path fill="#302823" d="M477.72 619.47 A84 84 0 0 1 438.47 629.99 L439.09 665.98 A120 120 0 0 0 495.18 650.95 Z"/>
+<path fill="#302823" d="M497.60 655.33 A125 125 0 0 1 439.18 670.98 L439.81 706.98 A161 161 0 0 0 515.05 686.81 Z"/>
+<path fill="#E2D6C3" d="M517.48 691.19 A166 166 0 0 1 439.90 711.97 L440.53 747.97 A202 202 0 0 0 534.93 722.67 Z"/>
+<path fill="#E2D6C3" d="M537.36 727.05 A207 207 0 0 1 440.61 752.97 L441.24 788.96 A243 243 0 0 0 554.81 758.53 Z"/>
+<path fill="#E2D6C3" d="M557.23 762.91 A248 248 0 0 1 441.33 793.96 L441.96 829.96 A284 284 0 0 0 574.69 794.39 Z"/>
+<text x="525.52" y="885.35" fill="#302823" font-size="26" font-weight="700" text-anchor="middle">稀疏 2</text>
+</g>
+<g id="pole10">
+<path fill="#302823" d="M435.53 629.99 A84 84 0 0 1 396.28 619.47 L378.82 650.95 A120 120 0 0 0 434.91 665.98 Z"/>
+<path fill="#302823" d="M434.82 670.98 A125 125 0 0 1 376.40 655.33 L358.95 686.81 A161 161 0 0 0 434.19 706.98 Z"/>
+<path fill="#E2D6C3" d="M434.10 711.97 A166 166 0 0 1 356.52 691.19 L339.07 722.67 A202 202 0 0 0 433.47 747.97 Z"/>
+<path fill="#E2D6C3" d="M433.39 752.97 A207 207 0 0 1 336.64 727.05 L319.19 758.53 A243 243 0 0 0 432.76 788.96 Z"/>
+<path fill="#E2D6C3" d="M432.67 793.96 A248 248 0 0 1 316.77 762.91 L299.31 794.39 A284 284 0 0 0 432.04 829.96 Z"/>
+<text x="348.48" y="885.35" fill="#302823" font-size="26" font-weight="700" text-anchor="middle">一维 2</text>
+</g>
+<g id="pole11">
+<path fill="#302823" d="M393.74 618.00 A84 84 0 0 1 365.00 589.26 L334.14 607.80 A120 120 0 0 0 375.20 648.86 Z"/>
+<path fill="#302823" d="M372.62 653.15 A125 125 0 0 1 329.85 610.38 L299.00 628.92 A161 161 0 0 0 354.08 684.00 Z"/>
+<path fill="#302823" d="M351.50 688.29 A166 166 0 0 1 294.71 631.50 L263.85 650.04 A202 202 0 0 0 332.96 719.15 Z"/>
+<path fill="#302823" d="M330.39 723.43 A207 207 0 0 1 259.57 652.61 L228.71 671.15 A243 243 0 0 0 311.85 754.29 Z"/>
+<path fill="#E2D6C3" d="M309.27 758.58 A248 248 0 0 1 224.42 673.73 L193.56 692.27 A284 284 0 0 0 290.73 789.44 Z"/>
+<text x="195.17" y="796.83" fill="#302823" font-size="26" font-weight="700" text-anchor="middle">通用 4</text>
+</g>
+<g id="pole12">
+<path fill="#302823" d="M363.53 586.72 A84 84 0 0 1 353.01 547.47 L317.02 548.09 A120 120 0 0 0 332.05 604.18 Z"/>
+<path fill="#302823" d="M327.67 606.60 A125 125 0 0 1 312.02 548.18 L276.02 548.81 A161 161 0 0 0 296.19 624.05 Z"/>
+<path fill="#E2D6C3" d="M291.81 626.48 A166 166 0 0 1 271.03 548.90 L235.03 549.53 A202 202 0 0 0 260.33 643.93 Z"/>
+<path fill="#E2D6C3" d="M255.95 646.36 A207 207 0 0 1 230.03 549.61 L194.04 550.24 A243 243 0 0 0 224.47 663.81 Z"/>
+<path fill="#E2D6C3" d="M220.09 666.23 A248 248 0 0 1 189.04 550.33 L153.04 550.96 A284 284 0 0 0 188.61 683.69 Z"/>
+<text x="106.65" y="643.52" fill="#302823" font-size="26" font-weight="700" text-anchor="middle">冗余 2</text>
+</g>
+<text x="437" y="542" fill="#302823" font-size="31" font-weight="900" text-anchor="middle">六轴</text>
+<text x="437" y="573" fill="#302823" font-size="18" font-weight="500" text-anchor="middle">12 个端点</text>
+<text x="900" y="230" fill="#302823" font-size="21" font-weight="600" text-anchor="middle">轴线</text>
+<text x="1080" y="230" fill="#B43B24" font-size="23" font-weight="700" text-anchor="middle">深入复杂</text>
+<text x="1328" y="230" fill="#302823" font-size="23" font-weight="700" text-anchor="middle">直观易读</text>
+<path d="M856 256L1445 256" stroke="#E2D6C3" stroke-width="2"/>
+<text x="900" y="309" fill="#726658" font-size="21" font-weight="500" text-anchor="middle">01</text>
+<text x="1030" y="309" fill="#B43B24" font-size="25" font-weight="700" text-anchor="middle">抽象</text>
+<text x="1128" y="312" fill="#B43B24" font-size="36" font-weight="800" text-anchor="middle">4</text>
+<text x="1278" y="309" fill="#302823" font-size="25" font-weight="700" text-anchor="middle">模拟</text>
+<text x="1376" y="312" fill="#302823" font-size="36" font-weight="800" text-anchor="middle">4</text>
+<path d="M856 345L1445 345" stroke="#E2D6C3" stroke-width="2"/>
+<text x="900" y="398" fill="#726658" font-size="21" font-weight="500" text-anchor="middle">02</text>
+<text x="1030" y="398" fill="#B43B24" font-size="25" font-weight="700" text-anchor="middle">实用</text>
+<text x="1128" y="401" fill="#B43B24" font-size="36" font-weight="800" text-anchor="middle">3</text>
+<text x="1278" y="398" fill="#302823" font-size="25" font-weight="700" text-anchor="middle">修饰</text>
+<text x="1376" y="401" fill="#302823" font-size="36" font-weight="800" text-anchor="middle">3</text>
+<path d="M856 434L1445 434" stroke="#E2D6C3" stroke-width="2"/>
+<text x="900" y="487" fill="#726658" font-size="21" font-weight="500" text-anchor="middle">03</text>
+<text x="1030" y="487" fill="#B43B24" font-size="25" font-weight="700" text-anchor="middle">致密</text>
+<text x="1128" y="490" fill="#B43B24" font-size="36" font-weight="800" text-anchor="middle">3</text>
+<text x="1278" y="487" fill="#302823" font-size="25" font-weight="700" text-anchor="middle">稀疏</text>
+<text x="1376" y="490" fill="#302823" font-size="36" font-weight="800" text-anchor="middle">2</text>
+<path d="M856 523L1445 523" stroke="#E2D6C3" stroke-width="2"/>
+<text x="900" y="576" fill="#726658" font-size="21" font-weight="500" text-anchor="middle">04</text>
+<text x="1030" y="576" fill="#B43B24" font-size="25" font-weight="700" text-anchor="middle">多维</text>
+<text x="1128" y="579" fill="#B43B24" font-size="36" font-weight="800" text-anchor="middle">4</text>
+<text x="1278" y="576" fill="#302823" font-size="25" font-weight="700" text-anchor="middle">一维</text>
+<text x="1376" y="579" fill="#302823" font-size="36" font-weight="800" text-anchor="middle">2</text>
+<path d="M856 612L1445 612" stroke="#E2D6C3" stroke-width="2"/>
+<text x="900" y="665" fill="#726658" font-size="21" font-weight="500" text-anchor="middle">05</text>
+<text x="1030" y="665" fill="#B43B24" font-size="25" font-weight="700" text-anchor="middle">创新</text>
+<text x="1128" y="668" fill="#B43B24" font-size="36" font-weight="800" text-anchor="middle">2</text>
+<text x="1278" y="665" fill="#302823" font-size="25" font-weight="700" text-anchor="middle">通用</text>
+<text x="1376" y="668" fill="#302823" font-size="36" font-weight="800" text-anchor="middle">4</text>
+<path d="M856 701L1445 701" stroke="#E2D6C3" stroke-width="2"/>
+<text x="900" y="754" fill="#726658" font-size="21" font-weight="500" text-anchor="middle">06</text>
+<text x="1030" y="754" fill="#B43B24" font-size="25" font-weight="700" text-anchor="middle">简洁</text>
+<text x="1128" y="757" fill="#B43B24" font-size="36" font-weight="800" text-anchor="middle">4</text>
+<text x="1278" y="754" fill="#302823" font-size="25" font-weight="700" text-anchor="middle">冗余</text>
+<text x="1376" y="757" fill="#302823" font-size="36" font-weight="800" text-anchor="middle">2</text>
+<path d="M856 790L1445 790" stroke="#E2D6C3" stroke-width="2"/>
+<text x="1150" y="843" fill="#302823" font-size="22" font-weight="500" text-anchor="middle">每端独立评 1–5 分，从内向外填格。</text>
+<path d="M55 937L1445 937" stroke="#302823" stroke-width="2"/>
+<text x="55" y="991" fill="#302823" font-size="23" font-weight="500" text-anchor="start">同号轴线的两个端点在圆心两侧相对。以第 6 轴为例，简洁填 4 格，冗余填 2 格。</text>
+</svg>
